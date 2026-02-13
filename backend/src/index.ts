@@ -4,7 +4,7 @@ const app = express();
 const port = Number(process.env.PORT) || 3000;
 
 app.get("/", (request, response) => {
-  response.send("Express + TypeScript Server");
+  response.send("Express + TypeScript Server Updated");
 });
 
 app.listen(port, () => {
